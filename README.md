@@ -141,4 +141,4 @@ when you no longer need manual control.
 
 ## License
 
-MacFan is released under the MIT License. See [LICENSE](LICENSE).
+MacFan is released under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE). Third-party portions remain under their original licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
